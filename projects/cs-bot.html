@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CS 봇 · WANDONAM</title>
-<meta name="description" content="고객 문의에 답변 초안을 건넵니다">
+<meta name="description" content="슬랙에 올라온 고객 문의에, 상품 자료의 근거가 붙은 답변 초안을 몇 초 안에 답니다">
 <meta property="og:title" content="CS 봇 · WANDONAM">
-<meta property="og:description" content="고객 문의에 답변 초안을 건넵니다">
+<meta property="og:description" content="슬랙에 올라온 고객 문의에, 상품 자료의 근거가 붙은 답변 초안을 몇 초 안에 답니다">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta name="theme-color" content="#0C0C0D">
@@ -29,8 +29,8 @@
 <section class="page-head"><div class="wrap">
   <div class="crumb"><a href="../projects.html">프로젝트</a> / CS 봇</div>
   <h1>CS 봇</h1>
-  <p class="lead"><span class="u">고객 문의에 답변 초안을 건넵니다 ·</span> <span class="u">2026년 5월 시작</span></p>
-  <p class="relief">상담 담당자가 문의마다 답을 처음부터 쓰던 일을 덜어 줍니다.</p>
+  <p class="lead"><span class="u">슬랙에 올라온 고객 문의에,</span> 상품 자료의 근거가 붙은 답변 초안을 몇 초 안에 <span class="u">답니다 ·</span> <span class="u">2026년 5월 시작</span></p>
+  <p class="relief">상담 담당자가 문의마다 자료를 찾아 답을 처음부터 쓰던 일을 덜어 줍니다.</p>
   <nav class="stepper" aria-label="진행 단계">
     <a href="#plan"><span class="dot"></span><span class="en" lang="en">PLAN</span><b>기획</b><small>무엇을 풀려 했나</small></a>
     <a href="#dev"><span class="dot"></span><span class="en" lang="en">BUILD</span><b>개발</b><small>무엇을 만들었나</small></a>
@@ -40,20 +40,20 @@
 </div></section>
 <div class="wrap">
   <section class="phase reveal" id="plan"><div class="phase-head"><span class="k" lang="en">01 PLAN</span><h2>기획</h2></div>
-    <p class="body">상담 담당자가 슬랙에 고객 질문을 올리면, 봇이 상품 자료를 찾아 답변 초안을 스레드에 달아 줍니다. 담당자는 그 초안을 확인해 고객에게 보냅니다. 상품 자료는 구글 시트에 두어 개발자가 아니어도 누구나 고칠 수 있게 했습니다.</p><ul class="bul"><li>근거가 없으면 지어내지 말고 "확인 후 안내드릴게요"라고 답하기</li><li>봇이 못 답한 질문은 사람이 채워 다음 답의 재료로 쓰기</li></ul>
+    <p class="body">상담 담당자가 슬랙에 고객 질문을 올리면, 봇이 상품 자료를 찾아 근거가 붙은 답변 초안을 몇 초 안에 스레드에 달아 줍니다. 담당자는 그 초안을 확인해 고객에게 보냅니다. 봇이 고객에게 직접 보내지는 않습니다. 상품 자료는 구글 시트에 두어 개발자가 아니어도 누구나 고칠 수 있게 했습니다. 봇이 못 답한 질문은 버리지 않고 모아, 사람이 답을 채우면 다음 답의 재료가 되게 했습니다.</p><ul class="bul"><li>근거가 없으면 지어내지 말고 "확인 후 안내드릴게요"라고 답하기</li><li>답마다 얼마나 확실한지 함께 보여 주기</li><li>봇이 못 답한 질문은 사람이 채워 다음 답의 재료로 쓰기</li></ul>
   </section>
   <section class="phase reveal" id="dev"><div class="phase-head"><span class="k" lang="en">02 BUILD</span><h2>개발</h2></div>
-    <ol class="tl"><li><span class="d">5월</span><span class="x">처음 설계한 날, 이 일에는 가장 큰 모델이 비용에 비해 과하다고 보고 가벼운 모델로 바꿨습니다. 가벼운 모델이 가끔 지시를 놓치는 부분은 코드에서 한 번 더 거릅니다.</span></li><li><span class="d">8월 초</span><span class="x">못 답한 질문을 하나씩 따져 보니 절반은 상품 이름을 조금 다르게 쓴 경우였고, 나머지는 자료가 없거나 모자란 경우였습니다. 그 뒤로 상품 별칭과 자료 채우기에 힘을 쏟았습니다.</span></li><li><span class="d">8월 말</span><span class="x">두 군데로 갈라져 있던 미처리 질문을 처리함 하나로 합쳤습니다.</span></li><li><span class="d">10월</span><span class="x">상품 여러 개를 한꺼번에 묻는 질문에 상품마다 나눠 답하도록 고쳤습니다.</span></li></ol>
+    <ol class="tl"><li><span class="d">5월</span><span class="x">처음 설계한 날, 이 일에는 가장 큰 모델이 비용에 비해 과하다고 보고 가벼운 모델로 바꿨습니다. 가벼운 모델이 가끔 지시를 놓치는 부분은 코드에서 한 번 더 거릅니다.</span></li><li><span class="d">8월 초</span><span class="x">못 답한 질문을 원인별로 하나씩 따져 보니, 가장 많은 건 상품 이름을 조금 다르게 쓴 경우였습니다. 나머지는 자료가 없거나 모자란 경우였습니다. 그 뒤로 상품 별칭과 자료 채우기에 힘을 쏟았습니다.</span></li><li><span class="d">8월 말</span><span class="x">승인된 답이 처음 물은 스레드에 회신으로 달리게 했습니다. 상품이 헷갈리면 후보를 버튼으로 고르게 했습니다.</span></li><li><span class="d">9월</span><span class="x">주문과 송장 조회를 붙였습니다.</span></li><li><span class="d">10월</span><span class="x">상품 여러 개를 한꺼번에 묻는 질문에 상품마다 나눠 답하도록 고쳤습니다.</span></li></ol>
     <div class="sub-row">
-      <div><div class="block-t">돌아가는 순서</div><div class="flow"><div class="node io"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><div>슬랙에 올라온 고객 질문</div></div><div class="node"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4-4"/></svg></span><div>상품 확인, 자료 찾기<small>여러 상품이면 하나씩</small></div></div><div class="node ai"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/></svg></span><div>초안과 신뢰도<small>근거 2개 이상 ✅, 1개 ⚠️, 없으면 ❌</small></div></div><div class="node hu"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><div>담당자가 확인해 고객에게</div></div><div class="node hu"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><div>못 답한 질문은 사람이 답을 채움<small>자료에 들어가고, 처음 물은 스레드에 답이 달립니다</small></div></div></div></div>
-      <div><div class="block-t">누가 무엇을 하나</div><ul class="keys"><li class="k-auto"><b>자동</b>상품을 찾고 자료를 뒤지다가, 답이 없으면 담당자를 부릅니다.</li><li class="k-ai"><b>AI</b>초안을 쓰되 근거 없는 말은 하지 않고, 끝에 "AI가 생성한 초안"이라고 붙입니다.</li><li class="k-hu"><b>사람</b>고객에게 나가는 마지막 답과 비어 있는 자료는 사람이 채웁니다.</li></ul></div>
+      <div><div class="block-t">돌아가는 순서</div><div class="flow"><div class="node io"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><div>슬랙에 올라온 고객 질문</div></div><div class="node"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4-4"/></svg></span><div>상품 확인, 자료 찾기<small>헷갈리면 후보를 버튼으로, 여러 상품이면 하나씩</small></div></div><div class="node ai"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/></svg></span><div>초안과 신뢰도<small>근거 2개 이상 ✅, 1개 ⚠️, 없으면 ❌</small></div></div><div class="node hu"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><div>담당자가 확인해 고객에게<small>봇은 고객에게 직접 보내지 않습니다</small></div></div><div class="node hu"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><div>못 답한 질문은 사람이 답을 채움<small>승인되면 밤사이 자료에 들어가고, 처음 물은 스레드에 답이 달립니다</small></div></div></div></div>
+      <div><div class="block-t">누가 무엇을 하나</div><ul class="keys"><li class="k-auto"><b>자동</b>상품을 찾고 자료를 찾아봅니다. 주문과 송장도 찾아 줍니다. 답이 없으면 담당자를 부르고 처리함에 올립니다.</li><li class="k-ai"><b>AI</b>초안을 쓰되 근거 없는 말은 하지 않고, 끝에 "AI가 생성한 초안"이라고 붙입니다.</li><li class="k-hu"><b>사람</b>고객에게 나가는 마지막 답과 비어 있는 자료는 사람이 채웁니다. 채운 답은 승인을 거쳐 자료에 들어갑니다.</li></ul></div>
     </div>
   </section>
   <section class="phase reveal" id="apply"><div class="phase-head"><span class="k" lang="en">03 APPLY</span><h2>적용</h2></div>
-    <div class="apply-grid"><div class="card"><h3><i class="dot d-auto" title="자동 실행"></i>정해진 시각</h3><p>매일 아침 8시, 처리함에 답을 기다리는 질문이 몇 건인지 알려 줍니다.</p></div><div class="card"><h3>사고와 고친 것</h3><p>여러 상품을 한꺼번에 묻는 질문에서 봇이 하나만 잡는 문제가 있었습니다. 원인을 둘로 나눠 보고하고, 상품을 하나로만 고르던 문제는 바로 고쳤습니다. 원재료 자료는 제품 라벨을 기준으로 다시 채우고 있습니다. 상품 이름을 한 줄에 몰아 쓰면 하나가 빠질 수 있다는 한계도 같은 보고에 적었습니다.</p></div></div>
+    <div class="apply-grid"><div class="card"><h3><i class="dot d-auto" title="자동 실행"></i>정해진 시각</h3><p>매일 아침 8시, 처리함에 답을 기다리는 질문이 몇 건인지 알려 줍니다. 낮 12시와 저녁 6시에는 승인된 답을 정리해 회신하고, 밤 0시 5분에 상품 자료에 반영합니다.</p></div><div class="card"><h3>모르면 모른다고</h3><p>근거가 없으면 "확인 후 안내드릴게요" 한 문장으로만 답합니다. 가격, 재고, 판매처는 답하지 않고 보상도 약속하지 않습니다. 답마다 근거 수에 따라 ✅, ⚠️, ❌를 붙여 확실한지, 애매한지, 모르는지를 보여 줍니다. 담당자는 어디를 더 봐야 할지 바로 압니다.</p></div><div class="card"><h3>못 답한 질문이 재료가 되기까지</h3><p>못 답한 질문은 알림 채널과 처리함에 저절로 모입니다. 담당자가 답을 채우고 승인하면 밤사이 상품 자료에 들어가고, 처음 물은 스레드에 답이 달립니다. 다음에 같은 질문이 오면 봇은 그 답을 근거로 씁니다.</p></div><div class="card"><h3>주문 조회와 말투</h3><p>고객 이름이나 주문 번호로 택배사, 송장 번호, 주문 상태를 찾아 줍니다. 주문 자료는 읽기만 하고, 전화번호는 가려서 보여 줍니다. 초안은 기본으로 차분한 말투로 쓰고, 버튼을 누르면 더 친근한 말투로 다시 씁니다.</p></div><div class="card"><h3>사고와 고친 것</h3><p>6월에는 못 답한 질문 12건이 처리함에 들어가지 않은 걸 찾아 다시 넣었습니다. 여러 상품을 한꺼번에 묻는 질문에서 봇이 하나만 잡는 문제도 있었습니다. 원인을 둘로 나눠 보고하고, 상품을 하나로만 고르던 문제는 바로 고쳤습니다. 원재료 자료는 제품 라벨을 기준으로 다시 채우고 있습니다. 상품 이름을 한 줄에 몰아 쓰면 하나가 빠질 수 있다는 한계도 같은 보고에 적었습니다.</p></div></div>
   </section>
   <section class="phase" id="result"><div class="phase-head"><span class="k" lang="en">04 RESULT</span><h2>결과</h2></div>
-    <div class="outcome"><div class="oc"><b><span class="u">2곳 → 1곳</span></b><span>나뉘어 있던 미처리 질문을 처리함 하나로 모음</span></div><div class="oc"><b><span class="u">약 __분 → __분</span><span class="unconf">확인 전</span></b><span>문의 한 건의 답을 처음부터 쓰던 시간이 초안 확인으로</span></div></div><div class="ba"><div class="ba-row"><div class="ba-b"><span>전에는</span>상담 담당자가 문의가 올 때마다 자료를 찾아 답을 처음부터 썼습니다.</div><div class="ba-arrow" aria-hidden="true">→</div><div class="ba-a"><span>지금은</span>질문을 올리면 근거와 신뢰도가 붙은 초안이 스레드에 먼저 달립니다.</div></div><div class="ba-row"><div class="ba-b"><span>전에는</span>봇이 못 답한 질문과 채널에서 모은 질문이 두 탭에 나뉘어 있어, 처리할 것을 놓치는 일이 생겼습니다.</div><div class="ba-arrow" aria-hidden="true">→</div><div class="ba-a"><span>지금은</span>모두 처리함 하나에 모이고, 사람이 답을 채우면 처음 물은 스레드에 회신이 갑니다.</div></div></div>
+    <div class="outcome"><div class="oc"><b><span class="u">초안까지 약 3초</span></b><span>기록에 남은 207건의 중앙값입니다. 8월 시범 운영 때 잰, 담당자가 다른 사람에게 묻고 답을 기다리던 시간은 중앙값 2.3시간이었습니다</span></div><div class="oc"><b><span class="u">문의 207건 ·</span> <span class="u">상품 190여 종</span></b><span>못 답한 질문은 처리함에 모이고, 승인되면 밤사이 자료에 들어가 처음 물은 자리에 답이 달립니다</span></div><div class="oc"><b><span class="u">227번 고침 ·</span> <span class="u">테스트 268개</span></b><span>지금까지 227번 고쳤고, 바꿀 때마다 테스트 268개가 지켜 줍니다</span></div></div><div class="ba"><div class="ba-row"><div class="ba-b"><span>전에는</span>상담 담당자가 문의가 올 때마다 자료를 찾아 답을 처음부터 썼습니다.</div><div class="ba-arrow" aria-hidden="true">→</div><div class="ba-a"><span>지금은</span>질문을 올리면 몇 초 안에 근거와 신뢰도가 붙은 초안이 스레드에 먼저 달립니다.</div></div><div class="ba-row"><div class="ba-b"><span>전에는</span>봇이 못 답한 질문과 채널에서 모은 질문이 두 탭에 나뉘어 있어, 처리할 것을 놓치는 일이 생겼습니다.</div><div class="ba-arrow" aria-hidden="true">→</div><div class="ba-a"><span>지금은</span>모두 처리함 하나에 모이고, 사람이 답을 채우면 처음 물은 스레드에 회신이 갑니다.</div></div></div>
     <div class="block-t">이런 화면을 받습니다</div>
   <div class="outs">
     <div class="mock">
@@ -84,6 +84,16 @@
           <span class="li">• 상품/표기: 상품 C</span>
           <span class="li">• 질문: “해외 배송 되나요?”</span>
           <span class="li">→ 처리함 시트에서 처리하기 (답변 칸을 채우고 승인)</span>
+        </div>
+      </div>
+      <div class="mock">
+        <div class="mock-bar"><span class="dots"><i></i><i></i><i></i></span><span class="ttl"># 상담 질문 · 송장 조회</span><span class="fake">예시 · 가상 데이터</span></div>
+        <div class="mock-body txt">
+          <span class="h">주문 조회 · 고객 A · 최근 30일</span>
+          <span class="li">• 주문 1건 · 배송 중</span>
+          <span class="li">• 택배사 가 · 송장 1234-5678-9012</span>
+          <span class="li">• 연락처 010-****-5678</span>
+          <span class="li mut">주문 자료는 읽기만 하고, 전화번호는 가려서 보여 줍니다</span>
         </div>
       </div>
     </div>
